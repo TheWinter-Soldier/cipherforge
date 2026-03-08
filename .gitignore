@@ -1,0 +1,11 @@
+# Build files
+*.o
+*.d
+*.out
+*.exe
+
+# VSCode
+.vscode/
+
+# OS files
+.DS_Store
